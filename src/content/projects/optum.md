@@ -6,7 +6,7 @@ client: "Optum (UnitedHealth Group)"
 role: "Design Lead (Contract) — Care Plans, Design System, User Research"
 category: "Design Systems"
 tools: ["Figma", "Mural", "Axure"]
-thumbnail: "/images/projects/optum-hero.jpg"
+thumbnail: "/images/projects/optum-plate.jpg"
 images:
   - "/images/projects/optum-hero.jpg"
 next: nielseniq

@@ -6,7 +6,7 @@ client: "NielsenIQ"
 role: "Design Lead (Contract) — Design System, Product UI, IA"
 category: "Design Systems"
 tools: ["Figma", "Miro", "InVision"]
-thumbnail: "/images/projects/niq-discover.jpg"
+thumbnail: "/images/projects/niq-plate.jpg"
 images:
   - "/images/projects/niq-discover.jpg"
 next: optum
