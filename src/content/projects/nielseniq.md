@@ -8,7 +8,7 @@ category: "Design Systems"
 tools: ["Figma", "Miro", "InVision"]
 thumbnail: "/images/projects/niq-plate.jpg"
 images:
-  - "/images/projects/niq-discover.jpg"
+  - "/images/projects/niq-sales-overview.webp"
 next: optum
 fit:
   heading: "Is this your team?"
@@ -67,7 +67,7 @@ Each flow had to balance flexibility with guidance. Power users needed to constr
 
 The resulting dashboard UI surfaced data through a tab-based report structure — Sales Overview, Trend Share & Sales, Volume Decomposition, Performance Drivers — letting users move between analytical perspectives without losing context. The "Context Carry" pattern I designed ensured that filters and selections persisted as users moved between views, eliminating the frustration of re-entering parameters.
 
-![NielsenIQ Discover product UI showing the Product Performance dashboard with trend share and sales data](/images/projects/niq-discover.jpg)
+![NielsenIQ Discover product UI showing the Product Performance report tabs with the Sales Overview report open](/images/projects/niq-product-performance.webp)
 
 ## Login & Brand Touch
 

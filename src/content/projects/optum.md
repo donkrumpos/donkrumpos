@@ -8,7 +8,7 @@ category: "Design Systems"
 tools: ["Figma", "Mural", "Axure"]
 thumbnail: "/images/projects/optum-plate.jpg"
 images:
-  - "/images/projects/optum-hero.jpg"
+  - "/images/projects/optum-dashboard.webp"
 next: nielseniq
 fit:
   heading: "Is this your team?"

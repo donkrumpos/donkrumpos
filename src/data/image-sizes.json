@@ -195,10 +195,6 @@
   1568,
   486
  ],
- "/images/projects/niq-discover.jpg": [
-  1200,
-  800
- ],
  "/images/projects/niq-ia.webp": [
   1000,
   5039
@@ -219,6 +215,14 @@
   1600,
   1200
  ],
+ "/images/projects/niq-product-performance.webp": [
+  1600,
+  906
+ ],
+ "/images/projects/niq-sales-overview.webp": [
+  1600,
+  912
+ ],
  "/images/projects/niq-ui-elements.webp": [
   1600,
   813
@@ -235,13 +239,13 @@
   1600,
   1171
  ],
+ "/images/projects/optum-dashboard.webp": [
+  1600,
+  1234
+ ],
  "/images/projects/optum-design-system.webp": [
   1205,
   1000
- ],
- "/images/projects/optum-hero.jpg": [
-  1200,
-  800
  ],
  "/images/projects/optum-personas.webp": [
   1600,
