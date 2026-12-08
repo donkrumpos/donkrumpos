@@ -17,10 +17,9 @@ export async function getStaticPaths() {
 const { project, next } = Astro.props;
 const { Content } = await render(project);
 
-const dateFormatted = project.data.date.toLocaleDateString('en-US', {
-  year: 'numeric',
-  timeZone: 'UTC', // dates are written as plain days; local time would slip a year
-});
+// No years on the page (2026-12-08): dates order the book but aren't shown.
+// The tools line shows only on recent jobs, so old stacks don't date the work.
+const tools = project.data.date.getUTCFullYear() >= 2018 ? project.data.tools ?? [] : [];
 
 const heroSrc = project.data.images?.[0] || project.data.thumbnail;
 const { liveUrl, fullPage, stats, statsNote, fit, ask } = project.data;
@@ -58,14 +57,10 @@ const shareImage = existsSync(`public/images/og/${project.id}.jpg`)
           <span class="meta-value">{project.data.role}</span>
         </div>
       )}
-      <div class="meta-item">
-        <span class="meta-label">Run</span>
-        <span class="meta-value">{dateFormatted}</span>
-      </div>
-      {project.data.tools && project.data.tools.length > 0 && (
+      {tools.length > 0 && (
         <div class="meta-item">
           <span class="meta-label">Tools</span>
-          <span class="meta-value">{project.data.tools.join(', ')}</span>
+          <span class="meta-value">{tools.join(', ')}</span>
         </div>
       )}
     </div>

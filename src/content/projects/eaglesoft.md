@@ -5,7 +5,7 @@ date: 2013-01-01
 client: "Patterson Dental (in-house)"
 role: "Design Lead — IA, Visual Design, Branding, Frontend Development"
 category: "UI/UX"
-tools: ["Adobe Creative Suite", "HTML/CSS", "Flash"]
+tools: ["Adobe Creative Suite", "HTML/CSS"]
 thumbnail: "/images/projects/eaglesoft.jpg"
 images:
   - "/images/projects/eaglesoft.jpg"

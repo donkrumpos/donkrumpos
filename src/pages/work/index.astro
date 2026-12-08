@@ -22,7 +22,8 @@ const award = (d: { description: string }) =>
   d.description.includes('Awwwards') ? 'Awwwards Site of the Day' : '';
 
 // The ledger: jobs with a write-up (linked) and the one-line jobs in
-// src/data/ledger.json (not linked), newest first.
+// src/data/ledger.json (not linked), newest first. The year orders the rows
+// but isn't shown (2026-12-08).
 type Row = { year: number; name: string; what: string; note?: string; href?: string };
 const rows: Row[] = [
   ...ledger.map((p) => ({
@@ -51,7 +52,6 @@ const rows: Row[] = [
         const facts: [string, string][] = [];
         if (d.client) facts.push(['Client', d.client]);
         if (d.role) facts.push(['Role', d.role]);
-        facts.push(['Run', String(d.date.getUTCFullYear())]);
         return (
           <ProofCard
             href={`/work/${project.id}/`}
@@ -75,7 +75,6 @@ const rows: Row[] = [
         <li>
           {row.href ? (
             <a class="ledger__row" href={row.href}>
-              <span class="ledger__year label">{row.year}</span>
               <span class="ledger__name">{row.name}</span>
               <span class="ledger__what">{row.what}</span>
               <span class="ledger__note label">{row.note}</span>
@@ -83,7 +82,6 @@ const rows: Row[] = [
             </a>
           ) : (
             <div class="ledger__row">
-              <span class="ledger__year label">{row.year}</span>
               <span class="ledger__name">{row.name}</span>
               <span class="ledger__what">{row.what}</span>
               <span class="ledger__note label">{row.note}</span>
