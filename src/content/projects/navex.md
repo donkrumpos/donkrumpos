@@ -10,7 +10,7 @@ tools: ["Figma", "Hugo", "JavaScript", "Sanity CMS", "Vercel", "Stripe", "Salesf
 thumbnail: "/images/projects/navex.jpg"
 images:
   - "/images/projects/navex.jpg"
-fullPage: "/images/projects/navex-full.png"
+fullPage: "/images/projects/navex-full.webp"
 ---
 
 NAVEX makes governance, risk and compliance software. I worked with them through CroMetrics, a conversion-optimization agency, on the pages that bring in new customers.

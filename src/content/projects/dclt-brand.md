@@ -10,10 +10,10 @@ tools: ["Illustrator", "InDesign", "Astro", "Tailwind"]
 thumbnail: "/images/projects/dclt-brand-thumb.jpg"
 images:
   - "/images/projects/dclt-brand-thumb.jpg"
-  - "/images/projects/dclt-brand-before-after.png"
-  - "/images/projects/dclt-brand-lockups.png"
-  - "/images/projects/dclt-brand-guide-logo.jpg"
-  - "/images/projects/dclt-brand-guide-colors.jpg"
+  - "/images/projects/dclt-brand-before-after.webp"
+  - "/images/projects/dclt-brand-lockups.webp"
+  - "/images/projects/dclt-brand-guide-logo.webp"
+  - "/images/projects/dclt-brand-guide-colors.webp"
 liveUrl: "https://doorcountylandtrust.org/brand/"
 stats:
   - value: "4"
