@@ -19,6 +19,12 @@ Schneider moves freight for some of the largest shippers in the country, includi
 
 None of that information was missing. The hard part was finding the three late loads among the other two thousand. OrangeHub had to work for a small business watching a handful of shipments and for an enterprise running a national network.
 
+## Watching the Work
+
+I stayed close to the people who would use it. I watched load managers work on site, interviewed them, and ran usability tests with beta shippers.
+
+One tester at Walmart put the problem plainly: they had thousands of loads, and every morning they applied the same six filters. They wished the system knew what they were looking for.
+
 ## Start With What Needs Attention
 
 A manager shouldn't have to watch every load. OrangeHub brings forward the loads and conditions that need a person and lets the rest stay quiet.
@@ -38,10 +44,12 @@ I designed the UI and the design system under it. The system takes Schneider's o
 
 Desktop is where the work happens. The mobile version is a compact way to check on loads away from the desk.
 
-## An Interface That Adapts
+## The System Suggests, the Manager Decides
 
-Different companies, and different managers inside them, watch for different things. Instead of one fixed view, OrangeHub used machine learning to adjust to each person's habits, so the loads and filters they cared about came forward the more they used it.
+Different companies, and different managers inside them, watch for different things. The Walmart tester's six filters became a feature: OrangeHub recognizes recurring behavior and suggests a configuration, so the loads and filters a manager cares about come forward. It only suggests. It never takes control away from the person using it.
+
+I designed that suggestion pattern and its controls. The engineers built the machine learning behind it.
 
 ## Designed and Built by the Same Hands
 
-I also built the front end of the React MVP. Building what I'd designed meant working in components, data states and interactions from the start, not a set of static screens handed to someone else.
+OrangeHub came out of a small R&D team of four developers. One teammate worked on Twilio messaging and another on Docker. The backend developer and I built the main app: I designed the interface and built the React front end of the MVP. Building what I'd designed meant working in components, data states and interactions from the start, not a set of static screens handed to someone else.
